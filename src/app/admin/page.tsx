@@ -65,12 +65,12 @@ export default function AdminPage() {
               mediaItems: [
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/mobile-security-app_53876-98145.jpg",
+                    "http://img.b2bpic.net/free-photo/mobile-security-app_53876-98145.jpg?_wi=2",
                   imageAlt: "User moderation",
                 },
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/luxurious-boardroom-space-within-multinational-company-used-meetings_482257-124520.jpg",
+                    "http://img.b2bpic.net/free-photo/luxurious-boardroom-space-within-multinational-company-used-meetings_482257-124520.jpg?_wi=3",
                   imageAlt: "User management interface",
                 },
               ],
@@ -83,12 +83,12 @@ export default function AdminPage() {
               mediaItems: [
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/modern-workspace-with-analytical-data-dashboards-displayed-devices_482257-126633.jpg",
+                    "http://img.b2bpic.net/free-photo/modern-workspace-with-analytical-data-dashboards-displayed-devices_482257-126633.jpg?_wi=2",
                   imageAlt: "Content analysis",
                 },
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/e-mail-global-communications-connection-social-networking-concept_53876-134026.jpg",
+                    "http://img.b2bpic.net/free-photo/e-mail-global-communications-connection-social-networking-concept_53876-134026.jpg?_wi=2",
                   imageAlt: "Content filtering",
                 },
               ],
@@ -101,12 +101,12 @@ export default function AdminPage() {
               mediaItems: [
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/luxurious-boardroom-space-within-multinational-company-used-meetings_482257-124520.jpg",
+                    "http://img.b2bpic.net/free-photo/luxurious-boardroom-space-within-multinational-company-used-meetings_482257-124520.jpg?_wi=4",
                   imageAlt: "Audit logs",
                 },
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/modern-workspace-with-analytical-data-dashboards-displayed-devices_482257-126633.jpg",
+                    "http://img.b2bpic.net/free-photo/modern-workspace-with-analytical-data-dashboards-displayed-devices_482257-126633.jpg?_wi=3",
                   imageAlt: "Activity tracking",
                 },
               ],
@@ -119,12 +119,12 @@ export default function AdminPage() {
               mediaItems: [
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-vector/image-upload-concept-landing-page_23-2148309692.jpg",
+                    "http://img.b2bpic.net/free-vector/image-upload-concept-landing-page_23-2148309692.jpg?_wi=2",
                   imageAlt: "Channel organization",
                 },
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-vector/flat-organizational-chart-infographic_23-2149016825.jpg",
+                    "http://img.b2bpic.net/free-vector/flat-organizational-chart-infographic_23-2149016825.jpg?_wi=2",
                   imageAlt: "Permission management",
                 },
               ],

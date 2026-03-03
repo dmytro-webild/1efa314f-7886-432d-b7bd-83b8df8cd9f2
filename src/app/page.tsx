@@ -70,44 +70,44 @@ export default function HomePage() {
           leftCarouselItems={[
             {
               imageSrc:
-                "http://img.b2bpic.net/free-photo/young-family-enjoying-trips_23-2149176501.jpg",
+                "http://img.b2bpic.net/free-photo/young-family-enjoying-trips_23-2149176501.jpg?_wi=1",
               imageAlt: "Islamic community gathering",
             },
             {
               imageSrc:
-                "http://img.b2bpic.net/free-photo/front-view-friends-with-smartphones_23-2149458427.jpg",
+                "http://img.b2bpic.net/free-photo/front-view-friends-with-smartphones_23-2149458427.jpg?_wi=1",
               imageAlt: "Discord communication",
             },
             {
               imageSrc:
-                "http://img.b2bpic.net/free-vector/futuristic-infographic-concept-with-evolution_23-2148452282.jpg",
+                "http://img.b2bpic.net/free-vector/futuristic-infographic-concept-with-evolution_23-2148452282.jpg?_wi=1",
               imageAlt: "3D digital interface",
             },
             {
               imageSrc:
-                "http://img.b2bpic.net/free-photo/cheerful-people-posing-with-hands-stacked_23-2147663733.jpg",
+                "http://img.b2bpic.net/free-photo/cheerful-people-posing-with-hands-stacked_23-2147663733.jpg?_wi=1",
               imageAlt: "Community collaboration",
             },
           ]}
           rightCarouselItems={[
             {
               imageSrc:
-                "http://img.b2bpic.net/free-vector/futuristic-infographic-concept-with-evolution_23-2148452282.jpg",
+                "http://img.b2bpic.net/free-vector/futuristic-infographic-concept-with-evolution_23-2148452282.jpg?_wi=2",
               imageAlt: "Advanced technology",
             },
             {
               imageSrc:
-                "http://img.b2bpic.net/free-photo/cheerful-people-posing-with-hands-stacked_23-2147663733.jpg",
+                "http://img.b2bpic.net/free-photo/cheerful-people-posing-with-hands-stacked_23-2147663733.jpg?_wi=2",
               imageAlt: "Community teamwork",
             },
             {
               imageSrc:
-                "http://img.b2bpic.net/free-photo/young-family-enjoying-trips_23-2149176501.jpg",
+                "http://img.b2bpic.net/free-photo/young-family-enjoying-trips_23-2149176501.jpg?_wi=2",
               imageAlt: "Diverse community",
             },
             {
               imageSrc:
-                "http://img.b2bpic.net/free-photo/front-view-friends-with-smartphones_23-2149458427.jpg",
+                "http://img.b2bpic.net/free-photo/front-view-friends-with-smartphones_23-2149458427.jpg?_wi=2",
               imageAlt: "Seamless chat",
             },
           ]}
@@ -137,12 +137,12 @@ export default function HomePage() {
               mediaItems: [
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/smiling-woman-using-smartphone-couch_53876-96944.jpg",
+                    "http://img.b2bpic.net/free-photo/smiling-woman-using-smartphone-couch_53876-96944.jpg?_wi=1",
                   imageAlt: "Chat interface",
                 },
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/e-mail-global-communications-connection-social-networking-concept_53876-134026.jpg",
+                    "http://img.b2bpic.net/free-photo/e-mail-global-communications-connection-social-networking-concept_53876-134026.jpg?_wi=1",
                   imageAlt: "Notifications system",
                 },
               ],
@@ -155,12 +155,12 @@ export default function HomePage() {
               mediaItems: [
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/luxurious-boardroom-space-within-multinational-company-used-meetings_482257-124520.jpg",
+                    "http://img.b2bpic.net/free-photo/luxurious-boardroom-space-within-multinational-company-used-meetings_482257-124520.jpg?_wi=1",
                   imageAlt: "Admin dashboard",
                 },
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/mobile-security-app_53876-98145.jpg",
+                    "http://img.b2bpic.net/free-photo/mobile-security-app_53876-98145.jpg?_wi=1",
                   imageAlt: "Moderation tools",
                 },
               ],
@@ -173,12 +173,12 @@ export default function HomePage() {
               mediaItems: [
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-vector/flat-organizational-chart-infographic_23-2149016825.jpg",
+                    "http://img.b2bpic.net/free-vector/flat-organizational-chart-infographic_23-2149016825.jpg?_wi=1",
                   imageAlt: "Role management",
                 },
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-vector/image-upload-concept-landing-page_23-2148309692.jpg",
+                    "http://img.b2bpic.net/free-vector/image-upload-concept-landing-page_23-2148309692.jpg?_wi=1",
                   imageAlt: "Media sharing",
                 },
               ],
@@ -191,12 +191,12 @@ export default function HomePage() {
               mediaItems: [
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/modern-workspace-with-analytical-data-dashboards-displayed-devices_482257-126633.jpg",
+                    "http://img.b2bpic.net/free-photo/modern-workspace-with-analytical-data-dashboards-displayed-devices_482257-126633.jpg?_wi=1",
                   imageAlt: "Analytics dashboard",
                 },
                 {
                   imageSrc:
-                    "http://img.b2bpic.net/free-photo/luxurious-boardroom-space-within-multinational-company-used-meetings_482257-124520.jpg",
+                    "http://img.b2bpic.net/free-photo/luxurious-boardroom-space-within-multinational-company-used-meetings_482257-124520.jpg?_wi=2",
                   imageAlt: "Performance metrics",
                 },
               ],
@@ -244,7 +244,7 @@ export default function HomePage() {
               avatarSrc:
                 "http://img.b2bpic.net/free-photo/closeup-young-female-professional-making-eye-contact-against-colored-background_662251-651.jpg",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/closeup-young-female-professional-making-eye-contact-against-colored-background_662251-651.jpg",
+                "http://img.b2bpic.net/free-photo/closeup-young-female-professional-making-eye-contact-against-colored-background_662251-651.jpg?_wi=1",
               avatarAlt: "Fatima Hassan",
             },
             {
@@ -258,7 +258,7 @@ export default function HomePage() {
               avatarSrc:
                 "http://img.b2bpic.net/free-photo/smiling-young-handsome-guy-wearing-green-shirt_141793-122624.jpg",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/smiling-young-handsome-guy-wearing-green-shirt_141793-122624.jpg",
+                "http://img.b2bpic.net/free-photo/smiling-young-handsome-guy-wearing-green-shirt_141793-122624.jpg?_wi=1",
               avatarAlt: "Ahmed Al-Mansouri",
             },
             {
@@ -272,7 +272,7 @@ export default function HomePage() {
               avatarSrc:
                 "http://img.b2bpic.net/free-photo/smiling-young-handsome-guy-wearing-green-shirt_141793-122624.jpg",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/smiling-young-handsome-guy-wearing-green-shirt_141793-122624.jpg",
+                "http://img.b2bpic.net/free-photo/smiling-young-handsome-guy-wearing-green-shirt_141793-122624.jpg?_wi=2",
               avatarAlt: "Sarah Mitchell",
             },
             {
@@ -286,7 +286,7 @@ export default function HomePage() {
               avatarSrc:
                 "http://img.b2bpic.net/free-photo/closeup-young-female-professional-making-eye-contact-against-colored-background_662251-651.jpg",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/closeup-young-female-professional-making-eye-contact-against-colored-background_662251-651.jpg",
+                "http://img.b2bpic.net/free-photo/closeup-young-female-professional-making-eye-contact-against-colored-background_662251-651.jpg?_wi=2",
               avatarAlt: "Omar El-Sayed",
             },
             {
@@ -300,7 +300,7 @@ export default function HomePage() {
               avatarSrc:
                 "http://img.b2bpic.net/free-photo/closeup-young-female-professional-making-eye-contact-against-colored-background_662251-651.jpg",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/closeup-young-female-professional-making-eye-contact-against-colored-background_662251-651.jpg",
+                "http://img.b2bpic.net/free-photo/closeup-young-female-professional-making-eye-contact-against-colored-background_662251-651.jpg?_wi=3",
               avatarAlt: "Zainab Aziz",
             },
             {
@@ -314,7 +314,7 @@ export default function HomePage() {
               avatarSrc:
                 "http://img.b2bpic.net/free-photo/smiling-young-handsome-guy-wearing-green-shirt_141793-122624.jpg",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/smiling-young-handsome-guy-wearing-green-shirt_141793-122624.jpg",
+                "http://img.b2bpic.net/free-photo/smiling-young-handsome-guy-wearing-green-shirt_141793-122624.jpg?_wi=3",
               avatarAlt: "Marcus Johnson",
             },
           ]}
