@@ -6,41 +6,26 @@ import { ServiceWrapper } from "@/components/ServiceWrapper";
 import Tag from "@/tag/Tag";
 
 const montserrat = Montserrat({
-  variable: "--font-montserrat",
-  subsets: ["latin"],
+  variable: "--font-montserrat",  subsets: ["latin"],
 });
 
 const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
+  variable: "--font-inter",  subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "Bayat Al-Islam | Muslim Community Platform",
-  description: "Join 100k+ Muslims and allies on Bayat Al-Islam. Inclusive Discord community with advanced chat, admin tools, moderation, and interfaith dialogue.",
-  keywords: "Muslim community, Discord platform, interfaith dialogue, Islamic learning, community management, moderation tools",
-  robots: {
+  title: "Bayat Al-Islam | Muslim Community Platform",  description: "Join 100k+ Muslims and allies on Bayat Al-Islam. Inclusive Discord community with advanced chat, admin tools, moderation, and interfaith dialogue.",  keywords: "Muslim community, Discord platform, interfaith dialogue, Islamic learning, community management, moderation tools",  robots: {
     index: true,
     follow: true,
   },
   openGraph: {
-    title: "Bayat Al-Islam - Unity Through Faith",
-    description: "A thriving community of 100k+ Muslims and friends united in faith, dialogue, and support. Connect on our advanced platform.",
-    url: "https://bayatalislamm.com",
-    siteName: "Bayat Al-Islam",
-    type: "website",
-    images: [
+    title: "Bayat Al-Islam - Unity Through Faith",    description: "A thriving community of 100k+ Muslims and friends united in faith, dialogue, and support. Connect on our advanced platform.",    url: "https://bayatalislamm.com",    siteName: "Bayat Al-Islam",    type: "website",    images: [
       {
-        url: "http://img.b2bpic.net/free-photo/close-up-happy-friends-hanging-out_23-2149293067.jpg",
-        alt: "Bayat Al-Islam Community",
-      },
+        url: "http://img.b2bpic.net/free-photo/close-up-happy-friends-hanging-out_23-2149293067.jpg",        alt: "Bayat Al-Islam Community"},
     ],
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Bayat Al-Islam Community Platform",
-    description: "Join 100k+ members in our inclusive Muslim and ally community on Discord.",
-    images: ["http://img.b2bpic.net/free-photo/close-up-happy-friends-hanging-out_23-2149293067.jpg"],
+    card: "summary_large_image",    title: "Bayat Al-Islam Community Platform",    description: "Join 100k+ members in our inclusive Muslim and ally community on Discord.",    images: ["http://img.b2bpic.net/free-photo/close-up-happy-friends-hanging-out_23-2149293067.jpg"],
   },
 };
 
